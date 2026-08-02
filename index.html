@@ -4,12 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recepción de Reportes - Gestión Educativa</title>
-    <!-- Tailwind CSS para un diseño limpio y profesional -->
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 </head>
 <body class="bg-gray-100 min-h-screen flex flex-col justify-between">
 
-    <!-- Encabezado Institucional -->
     <header class="bg-blue-900 text-white py-6 shadow-md">
         <div class="container mx-auto px-4 text-center">
             <h1 class="text-2xl font-bold">Portal de Recepción de Reportes</h1>
@@ -17,24 +15,17 @@
         </div>
     </header>
 
-    <!-- Contenido Principal / Formulario -->
     <main class="container mx-auto px-4 py-8 max-w-xl">
         <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
             <h2 class="text-xl font-semibold text-gray-800 mb-6 border-b pb-3">Envío de Informe de Gestión</h2>
             
-            <!-- 
-              NOTA: Para que funcione sin programar un backend, puedes conectar este formulario 
-              de forma gratuita a un servicio como Formspree (reemplazando el atributo action con tu endpoint de Formspree).
-            -->
-            <form action="https://formspree.io/f/tu-codigo-de-formspree" method="POST" enctype="multipart/form-data" class="space-y-4">
+            <form action="https://formspree.io/f/xlgqyznb" method="POST" enctype="multipart/form-data" class="space-y-4">
                 
-                <!-- Nombre y Centro -->
                 <div>
                     <label class="block text-gray-700 text-sm font-bold mb-2" for="nombre">Nombre del Director / Centro Educativo:</label>
                     <input class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" type="text" id="nombre" name="nombre" required placeholder="Ej. Lic. Ana Pérez / Esc. Juan Pablo Duarte">
                 </div>
 
-                <!-- Distrito Educativo -->
                 <div>
                     <label class="block text-gray-700 text-sm font-bold mb-2" for="distrito">Distrito Educativo:</label>
                     <select class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="distrito" name="distrito" required>
@@ -48,7 +39,6 @@
                     </select>
                 </div>
 
-                <!-- Tipo de Reporte -->
                 <div>
                     <label class="block text-gray-700 text-sm font-bold mb-2" for="tipo">Tipo de Reporte:</label>
                     <select class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="tipo" name="tipo" required>
@@ -60,19 +50,16 @@
                     </select>
                 </div>
 
-                <!-- Subir Archivo -->
                 <div>
                     <label class="block text-gray-700 text-sm font-bold mb-2" for="archivo">Adjuntar Archivo (PDF o Word):</label>
                     <input class="w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100" type="file" id="archivo" name="archivo" accept=".pdf,.doc,.docx" required>
                 </div>
 
-                <!-- Observaciones -->
                 <div>
                     <label class="block text-gray-700 text-sm font-bold mb-2" for="comentarios">Observaciones o Comentarios (Opcional):</label>
                     <textarea class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="comentarios" name="comentarios" rows="3" placeholder="Añada alguna nota relevante..."></textarea>
                 </div>
 
-                <!-- Botón de Envío -->
                 <div class="pt-4">
                     <button class="w-full bg-blue-900 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-800 transition duration-300 shadow-md" type="submit">
                         Enviar Reporte
@@ -83,10 +70,11 @@
         </div>
     </main>
 
-    <!-- Pie de página -->
     <footer class="bg-gray-200 text-gray-600 text-center py-4 text-xs mt-8">
         <p>Plataforma de Gestión Educativa • Todos los derechos reservados</p>
     </footer>
 
 </body>
 </html>
+           
+  
